@@ -6,7 +6,7 @@ The project focuses on recreating a modern product-design platform experience wi
 
 ## Live Demo
 
-https://shri-ram-n.github.io/mobbin-website-recreation/
+https://shri-ram-n.github.io/Mobbin-Website-Recreation/
 
 ## Project Overview
 
